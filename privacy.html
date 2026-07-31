@@ -14,9 +14,15 @@
     <p class="lead">本プライバシーポリシーは、Kando Ryota（以下「当方」といいます。）が提供する学習支援アプリおよび関連サービス（以下「本サービス」といいます。）における情報の取扱いを説明するものです。正式なアプリ名は公開時の表示に従います。</p>
     <div class="meta">
       <span>制定日：2026年6月13日</span>
-      <span>最終更新日：2026年6月13日</span>
+      <span>最終更新日：2026年7月31日</span>
       <span>運営者：Kando Ryota</span>
     </div>
+
+    <nav class="link-list" aria-label="法務ページ">
+      <a href="terms.html">利用規約</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="contact.html">お問い合わせ</a>
+    </nav>
 
     <section>
       <h2>1. 取得・処理する情報</h2>
@@ -26,6 +32,7 @@
         <li>元問題ファイルから抽出・生成されるページ画像、テキスト、構造化情報、プロンプト、問題本文、解答、解説、生成PDF等。</li>
         <li>ジョブID、処理状態、進捗、エラー情報、作成日時、更新日時、端末上の操作に関する情報。</li>
         <li>Firebase Authenticationによる匿名識別子、Firebase App Check token、端末・アプリの真正性確認に関する情報。</li>
+        <li>Firebase Analytics（Google Analytics for Firebase）によるアプリの利用状況に関する情報。画面表示、ファイルの取り込み、問題生成、練習セットの表示、生成物の書き出し開始等のイベント、イベントの発生日時、アプリのバージョン、OS、端末・アプリに関する情報、アプリインスタンスを識別するための情報等が含まれます。KPI計測イベントのパラメータとして、ファイル本文、画像、問題本文、解答・解説、ジョブID、氏名、連絡先その他の直接的な個人情報を送信しない方針です。</li>
         <li>お問い合わせフォームに入力された内容、連絡先、対応履歴。</li>
         <li>通知許可の状態。通知内容は、生成完了など本サービスの機能に必要な範囲に限ります。</li>
       </ul>
@@ -39,6 +46,7 @@
         <li>生成状況、生成完了、エラー等をユーザーに知らせるため。</li>
         <li>問い合わせ、削除依頼、権利侵害申告、障害報告に対応するため。</li>
         <li>品質改善、障害調査、負荷管理、セキュリティ確保、法令対応のため。</li>
+        <li>Firebase Analyticsにより、機能の利用状況、問題生成までの到達状況、エラー発生状況、生成物の利用状況等を集計・分析し、本サービスの品質および機能を改善するため。</li>
         <li>将来サブスクリプション等の有料機能を提供する場合に、購入状態の確認、購入復元、問い合わせ対応を行うため。</li>
       </ol>
     </section>
@@ -57,7 +65,7 @@
       <table>
         <tbody>
           <tr><th>Apple</th><td>App Store、アプリ配布、通知、ファイル選択、将来のApp内課金。</td></tr>
-          <tr><th>Google / Firebase</th><td>Firebase Authentication、Firebase App Check、Google Cloud、Cloud Run、Firestore、Cloud Storage、Google Gemini API。</td></tr>
+          <tr><th>Google / Firebase</th><td>Firebase Authentication、Firebase App Check、Google Cloud、Cloud Run、Firestore、Cloud Storage、Google Gemini API、Firebase Analytics（Google Analytics for Firebase）。</td></tr>
           <tr><th>Googleフォーム</th><td>問い合わせ、削除依頼、権利侵害申告等の受付。</td></tr>
           <tr><th>GitHub Pages</th><td>本ポリシー、利用規約、お問い合わせページの公開。</td></tr>
         </tbody>
@@ -74,12 +82,14 @@
     <section>
       <h2>6. 保存期間と削除</h2>
       <p>当方は、取得・処理する情報を、本サービスの提供、問い合わせ対応、不正利用防止、障害調査、法令対応その他正当な目的に必要な期間保存し、不要となった後に削除または匿名化するよう努めます。</p>
+      <p>Firebase Analyticsで収集された利用状況・KPIデータの保存期間、削除方法および集計・匿名化の扱いは、Firebase / Googleの仕様、設定および当方の利用設定に従います。Analyticsに送信されたイベントから、当方がファイル本文、画像、問題本文、解答・解説その他のユーザーコンテンツを復元することはできません。</p>
       <p>保存期限や削除対象は、機能、クラウド設定、法令上の要請、障害対応、権利侵害対応の必要性により異なります。保存期限が切れた場合、過去の生成物やアップロードファイルを閲覧またはダウンロードできなくなることがあります。</p>
       <p>データ削除、開示、訂正、利用停止等を希望する場合は、お問い合わせフォームからご連絡ください。本人確認および法令上必要な確認を行ったうえで、合理的な範囲で対応します。</p>
     </section>
 
     <section>
       <h2>7. 解析・広告・トラッキング</h2>
+      <p>本サービスでは、Google / Firebaseが提供するFirebase Analytics（Google Analytics for Firebase）を利用し、アプリの利用状況、機能ごとの到達状況、処理の成功・失敗、生成物の利用状況等を計測・集計します。これらの計測は、KPIの把握、品質改善、障害調査および機能改善を目的とします。Firebase Analyticsに送信するKPIイベントには、ファイル本文、画像、問題本文、解答・解説、ジョブID、氏名、連絡先その他の直接的な個人情報を含めません。</p>
       <p>本ポリシー作成時点では、広告目的のトラッキング、IDFA、ATT、AdMob等の広告SDKの利用は前提としていません。これらを導入する場合は、本ポリシー、アプリ内表示、App Store上の申告を更新し、必要な同意を取得します。</p>
       <p>障害調査や品質改善のため、OS、端末、クラウド基盤、Apple、Google等が提供する診断情報やログを確認する場合があります。可能な限り、問題本文、PDF本文、画像、個人情報などをログに出力しない方針で運用します。</p>
     </section>
@@ -102,7 +112,7 @@
           <tr><th>窓口</th><td><a href="contact.html">お問い合わせページ</a></td></tr>
         </tbody>
       </table>
-      <p class="small">本ポリシーは公開候補であり、正式公開時のアプリ仕様、App Store Connect設定、サブスクリプション条件、GoogleフォームURLに合わせて更新される場合があります。</p>
+      <p class="small">本ポリシーは、アプリ仕様、App Store Connect設定、サブスクリプション条件、GoogleフォームURLに合わせて更新される場合があります。</p>
     </section>
   </main>
 </body>
